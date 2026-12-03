@@ -2,6 +2,7 @@
   "name": "versus-code",
   "displayName": "versus-code",
   "description": "巨 硬 大 戰 代 碼",
+  "publisher": "niugnep",
   "version": "0.0.1",
   "engines": {
     "vscode": "^1.146.0"
